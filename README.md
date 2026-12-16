@@ -1295,3 +1295,5 @@
 - src/videocourts/package-lock.json
 - src/videocourts/package.json
 - src/videocourts/vercel.json
+## Parental Context
+- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
